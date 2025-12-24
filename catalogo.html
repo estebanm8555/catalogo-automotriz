@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Automotriz San Diego – Catálogo</title>
+
+<style>
+:root{
+    --azul:#0a4cff;
+    --rojo:#c40000;
+    --verde:#25D366;
+    --texto:#f2f2f2;
+}
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:linear-gradient(180deg,#0b0b0b,#111);
+    color:var(--texto);
+}
+header{
+    text-align:center;
+    padding:40px 20px;
+    background:
+      linear-gradient(135deg,rgba(0,0,0,.9),rgba(0,0,0,.9)),
+      linear-gradient(90deg,var(--azul),var(--rojo));
+    border-bottom:4px solid var(--rojo);
+}
+header img{width:150px;margin-bottom:14px}
+header h1{margin:0;font-size:34px}
+header p{margin-top:6px;opacity:.9}
+
+.catalogo{
+    padding:40px 25px 50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:26px;
+}
+.card{
+    background:linear-gradient(180deg,#1b1b1b,#121212);
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 14px 30px rgba(0,0,0,.75);
+    position:relative;
+}
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;
+    height:5px;
+    background:linear-gradient(90deg,var(--azul),var(--rojo));
+    border-radius:18px 18px 0 0;
+}
+.card h3{margin:0 0 12px;font-size:18px}
+.info{font-size:14px;line-height:1.6}
+.precio{margin-top:14px;font-size:20px;font-weight:700;color:#00ffbf}
+.whatsapp{
+    display:block;
+    margin-top:16px;
+    padding:12px;
+    text-align:center;
+    background:linear-gradient(180deg,#2efc8f,#1dbf63);
+    color:#000;
+    font-weight:800;
+    text-decoration:none;
+    border-radius:12px;
+}
+footer{
+    text-align:center;
+    padding:22px;
+    background:#0f0f0f;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Automotriz San Diego">
+    <h1>AUTOMOTRIZ SAN DIEGO</h1>
+    <p>RÍO BUENO · Catálogo de Vehículos</p>
+</header>
+
+<div class="catalogo">
+
+<!-- 1 --> <div class="card"><h3>VOLKSWAGEN BORA TDI ADVANCE (2017)</h3><div class="info">🔧 2.0 CC · ⛽ Diésel · 🧭 144.000 km</div><div class="precio">$7.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Volkswagen%20Bora%202017">📲 Consultar</a></div>
+
+<!-- 2 --> <div class="card"><h3>MITSUBISHI MONTERO SPORT (2008)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 252.482 km</div><div class="precio">$7.500.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Montero%20Sport%202008">📲 Consultar</a></div>
+
+<!-- 3 --> <div class="card"><h3>TOYOTA HILUX 4X4 DX (2018)</h3><div class="info">🔧 2.4 CC · ⛽ Diésel · 🧭 303.293 km</div><div class="precio">$12.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Toyota%20Hilux%202018">📲 Consultar</a></div>
+
+<!-- 4 --> <div class="card"><h3>FORD RANGER XLT (1995)</h3><div class="info">🔧 2.3 CC · ⛽ Gasolina · 🧭 290.000 km</div><div class="precio">$2.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Ford%20Ranger%201995">📲 Consultar</a></div>
+
+<!-- 5 --> <div class="card"><h3>MAHINDRA XL DCAB 4X4 (2008)</h3><div class="info">🔧 2.6 CC · ⛽ Diésel · 🧭 158.926 km</div><div class="precio">$4.000.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Mahindra%202008">📲 Consultar</a></div>
+
+<!-- 6 --> <div class="card"><h3>GREAT WALL WINGLE 5 (2019)</h3><div class="info">🔧 2.0 CC · ⛽ Diésel · 🧭 208.594 km</div><div class="precio">$5.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Wingle%205%202019">📲 Consultar</a></div>
+
+<!-- 7 --> <div class="card"><h3>JMC VIGUS WORK LX (2022)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 90.773 km</div><div class="precio">$9.890.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20JMC%20Vigus%202022">📲 Consultar</a></div>
+
+<!-- 8 --> <div class="card"><h3>JAC REFINE (2011)</h3><div class="info">🔧 2.8 CC · ⛽ Diésel · 🧭 No informado</div><div class="precio">$4.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20JAC%20Refine%202011">📲 Consultar</a></div>
+
+<!-- 9 --> <div class="card"><h3>NISSAN TERRANO AXS 4X4 (2007)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 No informado</div><div class="precio">$6.500.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Terrano%202007">📲 Consultar</a></div>
+
+<!-- 10 --> <div class="card"><h3>MITSUBISHI CANTER (2006)</h3><div class="info">🔧 3.9 CC · ⛽ Diésel · 🧭 No informado</div><div class="precio">$7.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Canter%202006">📲 Consultar</a></div>
+
+<!-- 11 --> <div class="card"><h3>KYS X5 (2023)</h3><div class="info">🔧 1.5 CC · ⛽ Gasolina · 🧭 32.000 km</div><div class="precio">$7.990.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20KYS%20X5%202023">📲 Consultar</a></div>
+
+<!-- 12 --> <div class="card"><h3>SUZUKI BALENO (1998)</h3><div class="info">🔧 1.6 CC · ⛽ Gasolina · 🧭 267.160 km</div><div class="precio">$1.650.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Suzuki%20Baleno%201998">📲 Consultar</a></div>
+
+<!-- 13 --> <div class="card"><h3>CHEVROLET FTR 1524 (2017)</h3><div class="info">🔧 7.8 CC · ⛽ Diésel · 🧭 399.800 km</div><div class="precio">$31.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Chevrolet%20FTR%202017">📲 Consultar</a></div>
+
+<!-- 14 --> <div class="card"><h3>KIA FRONTIER (2011)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 220.510 km</div><div class="precio">$7.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Kia%20Frontier%202011">📲 Consultar</a></div>
+
+<!-- 15 --> <div class="card"><h3>BRILLIANCE T30 (2022)</h3><div class="info">🔧 1.5 CC · ⛽ Diésel · 🧭 9.514 km</div><div class="precio">$5.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Brilliance%20T30%202022">📲 Consultar</a></div>
+
+<!-- 16 --> <div class="card"><h3>CHEVROLET N400 MAX (2022)</h3><div class="info">🔧 1.5 CC · ⛽ Gasolina · 🧭 111.755 km</div><div class="precio">$7.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20N400%20Max%202022">📲 Consultar</a></div>
+
+<!-- 17 --> <div class="card"><h3>NISSAN NP300 SE 4WD (2017)</h3><div class="info">🔧 2.3 CC · ⛽ Diésel · 🧭 206.812 km</div><div class="precio">$10.500.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20NP300%202017">📲 Consultar</a></div>
+
+<!-- 18 --> <div class="card"><h3>VOLKSWAGEN AMAROK 4X4 AUT (2013)</h3><div class="info">🔧 2.0 CC · ⛽ Diésel · 🧭 319.246 km</div><div class="precio">$10.700.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Amarok%202013">📲 Consultar</a></div>
+
+<!-- 19 --> <div class="card"><h3>MAZDA NEW BT-50 4X4 (2019)</h3><div class="info">🔧 2.2 CC · ⛽ Diésel · 🧭 162.995 km</div><div class="precio">$13.500.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Mazda%20BT50%202019">📲 Consultar</a></div>
+
+<!-- 20 --> <div class="card"><h3>TOYOTA HILUX DC 4X4 (2016)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 455.384 km</div><div class="precio">$10.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Hilux%202016">📲 Consultar</a></div>
+
+<!-- 21 --> <div class="card"><h3>MAZDA BT-50 DCAB SDX 4X2 (2011)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 259.816 km</div><div class="precio">$7.500.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20BT50%202011">📲 Consultar</a></div>
+
+<!-- 22 --> <div class="card"><h3>SSANGYONG KORANDO (2015)</h3><div class="info">🔧 2.0 CC · ⛽ Diésel · 🧭 152.464 km</div><div class="precio">$6.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Korando%202015">📲 Consultar</a></div>
+
+<!-- 23 --> <div class="card"><h3>NISSAN TERRANO (2012)</h3><div class="info">🔧 2.5 CC · ⛽ Diésel · 🧭 267.028 km</div><div class="precio">$5.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20la%20Terrano%202012">📲 Consultar</a></div>
+
+<!-- 24 --> <div class="card"><h3>NISSAN X-TRAIL 4X4 AUT (2010)</h3><div class="info">🔧 2.5 CC · ⛽ Gasolina · 🧭 209.260 km</div><div class="precio">$6.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20X-Trail%202010">📲 Consultar</a></div>
+
+<!-- 25 --> <div class="card"><h3>PEUGEOT 3008 ALLURE HDI AT (2015)</h3><div class="info">🔧 2.0 CC · ⛽ Diésel · 🧭 216.100 km</div><div class="precio">$9.300.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Peugeot%203008%202015">📲 Consultar</a></div>
+
+<!-- 26 --> <div class="card"><h3>SUZUKI JIMNY JLX 4X4 (2014)</h3><div class="info">🔧 1.3 CC · ⛽ Gasolina · 🧭 172.148 km</div><div class="precio">$7.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Jimny%202014">📲 Consultar</a></div>
+
+<!-- 27 --> <div class="card"><h3>VOLKSWAGEN GOL TRENDLINE G5 (2012)</h3><div class="info">🔧 1.6 CC · ⛽ Gasolina · 🧭 207.868 km</div><div class="precio">$3.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Gol%202012">📲 Consultar</a></div>
+
+<!-- 28 --> <div class="card"><h3>SUZUKI AERIO (2007)</h3><div class="info">🔧 1.6 CC · ⛽ Gasolina · 🧭 186.995 km</div><div class="precio">$3.950.000 + 3%</div><a class="whatsapp" href="https://wa.me/56994448070?text=Hola%20quisiera%20saber%20si%20sigue%20disponible%20el%20Suzuki%20Aerio%202007">📲 Consultar</a></div>
+
+</div>
+
+<footer>
+📲 WhatsApp +56 9 9444 8070 · Automotriz San Diego – Río Bueno
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
